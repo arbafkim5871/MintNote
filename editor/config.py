@@ -8,7 +8,7 @@ from pathlib import Path
 from tkinter import font as tkfont
 from typing import Dict, List, Optional
 
-APP_TITLE = "Memo - Python Text Editor"
+APP_TITLE = "MintNote"
 SETTINGS_PATH = Path.home() / ".memo_editor_settings.json"
 
 # Novelpia-style character count exclusion characters (easy to modify here)
